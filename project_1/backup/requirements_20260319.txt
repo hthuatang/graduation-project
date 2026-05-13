@@ -1,0 +1,8 @@
+PyQt5
+PyQtWebEngine
+open3d==0.19.0
+numpy
+pandas
+opencv-python
+pyvista
+vtk
